@@ -1,0 +1,26 @@
+# Roadmap
+
+There is a lot of work remaining before Rasputin reaches a level that we can consider semi-mature. All tasks are important, and some are extremely time consuming to implement, and probably requires research to do properly.
+
+Feel free to add items, and preferably, select one that you think sounds interesting.
+
+## Rasputin core
+
+ * Add constrained triangulation based on a surrounding polygon
+ * Get a CI system in place
+ * Add C++ tests
+ * Add Python tests
+ * Add support for reading DEMs from a catalog of GeoTIFF files
+ * Add face-to-face iteration to extract contiguous surfaces based on general conditions
+ * Compute watershed for any point on the surface
+
+## Rasputin Avalanche Forecast Visualizer
+
+ * Add textures to various terrain features distinguishable by height, aspect, and slope
+ * Add support for selecting and inspecting the different avanlanche types for a given area
+ * Implement a simulator for computing local wind
+ * Implement a snow deposition model based on local wind
+ * Implement a snow pack model usable to assess the stability of a snowpack
+ * Add sun position and visualize shades, preferably by specifying a precise timestamp
+ * Deploy the software somewhere, so people can use it
+ * Formulate a disclaimer stating that everybody will have to use the software at their own risk
