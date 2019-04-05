@@ -1,6 +1,6 @@
-# What's the deal with the stupid name?
+# What's the deal with the name?
 
-The name is not stupid, and pays tribute to the fact that it can convert RASter fil to Triangulated Irregular Networks (TINS). The *pu* in the middle just makes an awesome name.
+The name indicates that RASpuTIN can convert RASter fil to Triangulated Irregular Networks (TINS). The *pu* in the middle just makes an awesome name.
 
 # Why is it developed?
 
