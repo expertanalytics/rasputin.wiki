@@ -17,10 +17,11 @@ Feel free to add items, and preferably, select one that you think sounds interes
 ## Rasputin Avalanche Forecast Visualizer
 
  * Add textures to various terrain features distinguishable by height, aspect, and slope
- * Add support for selecting and inspecting the different avanlanche types for a given area
+ * Add support for selecting and inspecting the different avalanche types for a given area
+ * Vectorise computations of surface colouring
  * Implement a simulator for computing local wind
  * Implement a snow deposition model based on local wind
  * Implement a snow pack model usable to assess the stability of a snowpack
- * Add sun position and visualize shades, preferably by specifying a precise timestamp
+ * Add sun position and visualise shades, preferably by specifying a precise timestamp
  * Deploy the software somewhere, so people can use it
  * Formulate a disclaimer stating that everybody will have to use the software at their own risk
