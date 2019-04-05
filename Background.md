@@ -1,10 +1,10 @@
 # What's the deal with the name?
 
-The name indicates that RASpuTIN can convert RASter fil to Triangulated Irregular Networks (TINS). The *pu* in the middle just makes an awesome name.
+The name indicates that RASpuTIN can convert RASter files to Triangulated Irregular Networks (TINS). The **pu** in the middle just makes an awesome name.
 
 # Why is it developed?
 
-Five years ago, one of Rasputin's authors was a main developer of an Open Source hybrid C++/Python framework for doing distributed hydrological modelling and forecasting, called [SHyFT](https://github.com/statkraft/shyft). It was clear then, that in order to get more precise forcing data into the models, information about slope, aspect and shades, in addition to height, was needed. However, it was not a prioritised task at the time. The idea of constructing a tool that can read raster DEMS and convert these into surface meshes is quite natural and has been done several times before. However, we wanted to have full control of the software stack, and utilise as much high-quality existing software as possible.
+Five years ago, one of Rasputin's authors was a main developer of an Open Source hybrid C++/Python framework for doing distributed hydrological modelling and forecasting, called [SHyFT](https://github.com/statkraft/shyft). It was clear then, that in order to get more precise forcing data into the models, information about slope, aspect and shades, in addition to height, was needed. However, it was not a prioritised task at the time. The idea of constructing a tool that can read raster DEMS and convert these into surface meshes is quite natural and has been done several times before. However, we wanted to have full control of the software stack, and utilise as much existing high-quality software as possible.
 
 # Where can Rasputin come in handy?
 
@@ -22,3 +22,4 @@ It would be cool to make a system that allows users of smart phones to see the a
 
 In hydrological modelling, Rasputin could automatically compute watershed areas for any given point, and also compute water routes in the terrain. Having a webgl output format, Rasputin can be used to visualise various geometrically distributed fields to guide the interpretation of model results from e.g. SHyFT.
 
+Also, please see the [Roadmap](https://github.com/expertanalytics/rasputin/wiki).
