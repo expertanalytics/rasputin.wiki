@@ -6,8 +6,8 @@ Feel free to add items, and preferably, select one that you think sounds interes
 
 ## Rasputin core
 
- * Add constrained triangulation based on a surrounding polygon (In progress)
- * Get a CI system in place (In progress)
+ * _Add constrained triangulation based on a surrounding polygon (In progress)_
+ * _Get a CI system in place (In progress)_
  * Add C++ tests
  * Add Python tests (Continuous)
  * **Add support for reading DEMs from a catalog of GeoTIFF files (Done)**
