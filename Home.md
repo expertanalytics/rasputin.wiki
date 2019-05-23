@@ -6,13 +6,16 @@ Feel free to add items, and preferably, select one that you think sounds interes
 
 ## Rasputin core
 
- * Add constrained triangulation based on a surrounding polygon
- * Get a CI system in place
+ * Add constrained triangulation based on a surrounding polygon (In progress)
+ * Get a CI system in place (In progress)
  * Add C++ tests
- * Add Python tests
- * Add support for reading DEMs from a catalog of GeoTIFF files
+ * Add Python tests (Continuous)
+ * **Add support for reading DEMs from a catalog of GeoTIFF files (Done)**
  * Add face-to-face iteration to extract contiguous surfaces based on general conditions
  * Compute watershed for any point on the surface
+ * **Add tin repository in hdf5 format (Done)**
+ * **Add raster based land cover type repository (Done)**
+ * **Mesh partitioning based on land cover types (Done)**
 
 ## Rasputin Avalanche Forecast Visualizer
 
